@@ -160,4 +160,10 @@ on startup. To create a new migration after changing `app/db/models.py`:
 docker compose exec backend alembic revision --autogenerate -m "describe the change"
 docker compose exec backend alembic upgrade head
 ```
+## Swagger
+<img width="3024" height="1728" alt="image" src="https://github.com/user-attachments/assets/aaf409d7-389b-440f-9306-af26c94b0658" />
+
+## Docker Container
+<img width="2522" height="1694" alt="image" src="https://github.com/user-attachments/assets/b8862880-a18f-4cb3-9735-d4124ef7d6df" />
+
 
