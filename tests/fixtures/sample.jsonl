@@ -1,0 +1,3 @@
+{"dialogId": "d1", "meeting": {"meetingId": "M001", "transcriptSegments": [{"text": "Let's start the meeting.", "speakerName": "Project Manager"}, {"text": "Sounds good.", "speakerName": "Designer"}]}, "dialog": {"dialogTurns": []}}
+{"dialogId": "d2", "meeting": {"meetingId": "M001", "transcriptSegments": [{"text": "Let's start the meeting.", "speakerName": "Project Manager"}, {"text": "Sounds good.", "speakerName": "Designer"}]}, "dialog": {"dialogTurns": []}}
+{"dialogId": "d3", "meeting": {"meetingId": "M002", "transcriptSegments": [{"text": "Second meeting begins.", "speakerName": "Project Manager"}, {"text": "Agreed on the budget.", "speakerName": "Finance"}, {"text": "Any objections?", "speakerName": "Project Manager"}]}, "dialog": {"dialogTurns": []}}
